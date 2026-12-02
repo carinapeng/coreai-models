@@ -127,6 +127,7 @@ def _get_registry() -> dict[str, ModelEntry]:
     from coreai_models.models.macos.gemma3_text import Gemma3ForCausalLM
     from coreai_models.models.macos.gemma3n import Gemma3nForCausalLM
     from coreai_models.models.macos.gpt_oss import GptOssForCausalLM
+    from coreai_models.models.macos.granite_moe import GraniteMoeForCausalLM
     from coreai_models.models.macos.mistral import MistralForCausalLM
     from coreai_models.models.macos.mixtral import MixtralForCausalLM
     from coreai_models.models.macos.muse_glimmer import MuseGlimmerForCausalLM
@@ -158,6 +159,9 @@ def _get_registry() -> dict[str, ModelEntry]:
         ),
         "gpt_oss": ModelEntry(
             macos_class=GptOssForCausalLM,
+        ),
+        "granitemoe": ModelEntry(
+            macos_class=GraniteMoeForCausalLM,
         ),
         "mistral": ModelEntry(
             macos_class=MistralForCausalLM,
